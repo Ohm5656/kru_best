@@ -1,0 +1,191 @@
+:root {
+  --bg: #edf2f7;
+  --card-bg: #fff;
+  --accent: #f38824;
+  --text: #333;
+  --soft: #fcf5e8;
+  --radius: 14px;
+  --shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+main {
+  flex: 1; 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 24px 16px;
+}
+
+
+body {
+  font-family: 'Prompt', sans-serif;
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--text);
+  min-height: 100vh; 
+  display: flex;
+  flex-direction: column;
+}
+
+
+header {
+  background: #e6f0fa;
+  padding: 16px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  color: #222;
+  
+}
+
+.logo span {
+  color: rgb(255, 102, 0);
+}
+
+nav a {
+  margin-right: 20px;
+  color: black;
+  font-weight: 500;
+}
+
+.auth {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.auth button {
+  background: #ff9473;
+  color: white;
+  border: none;
+  padding: 6px 14px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.container {
+  width: 100%;
+  max-width: none; 
+  border-radius: var(--radius);
+  padding: 32px;
+  background: var(--card-bg);
+  box-shadow: var(--shadow);
+  display: flex;
+  gap: 32px;
+  margin: 0 auto; 
+}
+
+
+.profile-pic img {
+  width: 300px;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.gallery {
+  display: flex;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.gallery img {
+  width: 60px;
+  height: 60px;
+  border-radius: 8px;
+  object-fit: cover;
+  cursor: pointer;
+}
+
+.info {
+  flex: 1;
+}
+
+.badge {
+  display: inline-block;
+  background: #35d07f;
+  color: white;
+  font-size: 12px;
+  padding: 3px 8px;
+  border-radius: 999px;
+  margin-bottom: 8px;
+}
+
+.name {
+  font-size: 24px;
+  margin: 4px 0 0 0;
+}
+
+.tagline {
+  font-size: 14px;
+  color: #777;
+  margin-top: -4px;
+}
+
+.meta {
+  margin: 12px 0;
+  font-size: 14px;
+}
+
+.meta span {
+  background: var(--soft);
+  padding: 4px 10px;
+  border-radius: 999px;
+  margin-right: 8px;
+}
+
+.details {
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.button {
+  background: var(--accent);
+  border: none;
+  padding: 8px 16px;
+  color: white;
+  border-radius: 8px;
+  margin-top: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+iframe {
+  width: 100%;
+  height: 250px;
+  border: none;
+  margin-top: 24px;
+  border-radius: var(--radius);
+}
+
+footer {
+  background: #222;
+  padding: 7px 24px;
+  text-align: center;
+  color: white;
+  font-size: 13px;
+}
+
+/* ลบ underline และปรับสี link */
+a {
+  color: black;
+  text-decoration: none;
+}
+
+/* เวลา hover ให้เปลี่ยนสีเป็นส้ม */
+a:hover {
+  color: #f38824;
+}
